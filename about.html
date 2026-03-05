@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about NostaCafe - your neighborhood cafe serving premium coffee, fresh bread, and delicious cakes since 2020.">
+    <meta name="keywords" content="about NostaCafe, local cafe, fresh bakery, coffee shop, artisan bread">
+    <title>About NostaCafe - Premium Coffee & Fresh Bakery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">NostaCafe</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="#" class="cart-icon" id="cartBtn">🛒 <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="about-page">
+        <div class="container">
+            <h1 class="page-title">About NostaCafe</h1>
+            
+            <div class="about-content">
+                <h2>Our Story</h2>
+                <p>Founded in 2020, NostaCafe began as a small neighborhood cafe with a simple mission: to bring the finest coffee, freshly baked bread, and delicious cakes to our community. What started in a cozy corner shop has grown into a beloved local brand, but our commitment to quality and freshness remains unchanged.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">☕</div>
+                    <h3>Premium Coffee</h3>
+                    <p>100% Arabica beans, freshly roasted and ground for the perfect cup every time.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🍞</div>
+                    <h3>Fresh Daily</h3>
+                    <p>All our bread and pastries are baked fresh every morning using traditional recipes.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🍰</div>
+                    <h3>Artisan Cakes</h3>
+                    <p>Handcrafted by skilled pastry chefs using premium ingredients and time-honored techniques.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Same-day delivery available. Free shipping on orders over $30.</p>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <h2>Our Mission</h2>
+                <p>To provide our customers with the highest quality coffee, bread, and cakes while supporting sustainable farming practices and local communities. Every product we sell is made with care, using natural ingredients and traditional methods that honor the craft of baking and coffee roasting.</p>
+            </div>
+
+            <div class="about-content">
+                <h2>Why NostaCafe?</h2>
+                <ul class="why-list">
+                    <li>✓ 100% natural ingredients - no preservatives or artificial additives</li>
+                    <li>✓ Freshly baked every morning by master bakers</li>
+                    <li>✓ Premium Arabica coffee beans from sustainable farms</li>
+                    <li>✓ Award-winning quality and taste</li>
+                    <li>✓ Fast and reliable delivery service</li>
+                    <li>✓ 100% satisfaction guarantee</li>
+                </ul>
+            </div>
+
+            <div class="cta-section">
+                <h2>Ready to Experience the NostaCafe Difference?</h2>
+                <p>Join thousands of satisfied customers who trust us for their daily coffee and bakery needs</p>
+                <a href="products.html" class="btn btn-primary">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>NostaCafe</h3>
+                    <p>Your neighborhood cafe serving premium coffee, fresh bread, and delicious cakes.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NostaCafe. All rights reserved. | Premium Coffee, Fresh Bread & Cakes</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- Shopping Cart Modal -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-modal-content">
+            <div class="cart-header">
+                <h2>Shopping Cart</h2>
+                <span class="close-cart">&times;</span>
+            </div>
+            <div id="cartItems" class="cart-items">
+                <!-- Cart items will be inserted here -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <strong>Total:</strong>
+                    <span id="cartTotal">$0.00</span>
+                </div>
+                <button class="btn btn-primary" id="checkoutBtn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

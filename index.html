@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NostaCafe - Premium coffee powder, fresh bread, and delicious cakes. Order online for delivery or pickup from our cafe.">
+    <meta name="keywords" content="coffee powder, fresh bread, cakes, cafe, bakery, coffee beans, pastries">
+    <title>NostaCafe - Premium Coffee, Fresh Bread & Delicious Cakes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">NostaCafe</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="#" class="cart-icon" id="cartBtn">🛒 <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Welcome to NostaCafe</h1>
+                    <p>Your Neighborhood Coffee & Bakery</p>
+                    <p class="hero-subtitle">Premium coffee powder, freshly baked bread, and delicious cakes delivered to your door</p>
+                    <a href="products.html" class="btn btn-primary">Order Now</a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500&h=500&fit=crop" alt="Coffee and pastries" onerror="this.style.display='none'">
+                </div>
+            </div>
+            
+            <div class="features-row">
+                <div class="feature-item">
+                    <div class="feature-icon">🚚</div>
+                    <div class="feature-text">
+                        <h3>Free Delivery</h3>
+                        <p>On orders over $30</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">☕</div>
+                    <div class="feature-text">
+                        <h3>Fresh Daily</h3>
+                        <p>Baked fresh every morning</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🌿</div>
+                    <div class="feature-text">
+                        <h3>Premium Quality</h3>
+                        <p>100% organic coffee beans</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="best-sellers">
+        <div class="container">
+            <h2 class="section-title">Best Sellers</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=300&h=300&fit=crop" alt="Premium Coffee Powder" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Crect fill=%22%23f5f5dc%22 width=%22300%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-size=%2260%22 text-anchor=%22middle%22 dy=%22.3em%22%3E☕%3C/text%3E%3C/svg%3E'">
+                        <span class="badge">Best Seller</span>
+                    </div>
+                    <h3>Premium Coffee Powder</h3>
+                    <p class="price">$12.99</p>
+                    <p class="description">100% Arabica coffee beans, freshly ground</p>
+                    <button class="btn btn-add-cart" data-id="1" data-name="Premium Coffee Powder" data-price="12.99">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=300&h=300&fit=crop" alt="Sourdough Bread" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Crect fill=%22%23f5f5dc%22 width=%22300%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-size=%2260%22 text-anchor=%22middle%22 dy=%22.3em%22%3E🍞%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <h3>Sourdough Bread</h3>
+                    <p class="price">$6.99</p>
+                    <p class="description">Artisan sourdough, baked fresh daily</p>
+                    <button class="btn btn-add-cart" data-id="2" data-name="Sourdough Bread" data-price="6.99">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300&h=300&fit=crop" alt="Chocolate Cake" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Crect fill=%22%23f5f5dc%22 width=%22300%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-size=%2260%22 text-anchor=%22middle%22 dy=%22.3em%22%3E🍰%3C/text%3E%3C/svg%3E'">
+                        <span class="badge premium">Premium</span>
+                    </div>
+                    <h3>Chocolate Cake</h3>
+                    <p class="price">$18.99</p>
+                    <p class="description">Rich chocolate cake with ganache</p>
+                    <button class="btn btn-add-cart" data-id="3" data-name="Chocolate Cake" data-price="18.99">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="customer-reviews">
+        <div class="container">
+            <h2 class="section-title">Customer Reviews</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Absolutely love my new mug! The quality is outstanding and it keeps my coffee hot for hours. Best purchase I've made this year."</p>
+                    <p class="reviewer-name">- Sarah M.</p>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Beautiful craftsmanship and the perfect size. I use it every single day. Highly recommend CozyCup to everyone!"</p>
+                    <p class="reviewer-name">- James T.</p>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"The wooden tumbler is amazing! Eco-friendly and stylish. Great customer service too. Will definitely order again."</p>
+                    <p class="reviewer-name">- Emily R.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Choose NostaCafe?</h2>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon">☕</div>
+                    <h3>Premium Coffee</h3>
+                    <p>100% Arabica beans sourced from the finest coffee plantations, freshly roasted and ground</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">🍞</div>
+                    <h3>Fresh Baked Daily</h3>
+                    <p>Our bread and pastries are baked fresh every morning using traditional recipes</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">🍰</div>
+                    <h3>Artisan Cakes</h3>
+                    <p>Handcrafted cakes made with premium ingredients and lots of love</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">❤️</div>
+                    <h3>Made with Care</h3>
+                    <p>Every product is prepared with attention to detail and passion for quality</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to our newsletter for exclusive offers, new products, and special promotions!</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>NostaCafe</h3>
+                    <p>Your neighborhood cafe serving premium coffee, fresh bread, and delicious cakes.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NostaCafe. All rights reserved. | Premium Coffee, Fresh Bread & Cakes</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- Shopping Cart Modal -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-modal-content">
+            <div class="cart-header">
+                <h2>Shopping Cart</h2>
+                <span class="close-cart">&times;</span>
+            </div>
+            <div id="cartItems" class="cart-items">
+                <!-- Cart items will be inserted here -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <strong>Total:</strong>
+                    <span id="cartTotal">$0.00</span>
+                </div>
+                <button class="btn btn-primary" id="checkoutBtn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
